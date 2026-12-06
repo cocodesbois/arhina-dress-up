@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "assets": {
+    "assets/sprites/background.png": "f7d0aea94e357eb355ca1c5d9279fbdf52bfb2b527aa1b21d563a3090724e74f",
+    "assets/sprites/body.png": "51889d5b431564c1236b83e131b2b38d7bb7083936fffc53f79c0c6135fdf81a",
+    "assets/sprites/drape001.png": "2a2d0eb8906c1081c762ccaf8a56326cf87a746dccf956ef36775a3ffd92b221",
+    "assets/sprites/hair001.png": "ba7f644fa94da091170f7e5bbc2b5521f39703afd8b0f73a6d33441a5e3e1d0f",
+    "assets/sprites/pants001.png": "6a511cb847c08fb159d9b9a922ef1f48758828ca94ee55ca14f43dc33ee6b955",
+    "assets/sprites/shoes001.png": "8d95cff6f5b595dcf32736c940d68b78d20bd00c6fdd5ed71bb6c079700c2fb8",
+    "assets/sprites/top001.png": "6a2655510da7683b83a5669a34c6b42739b037517f1bc96e281bb126f242c84a",
+    "public/images/optimized/background.webp": "ec582f005604bbaea6b5990b61b879dbcf64c4ae5d1eab6dd482610f2ad89ef2",
+    "public/images/optimized/body.webp": "96a2bf2f7e638eea544955fade923d0541b40992a4cd08803e65d010134ccc07",
+    "public/images/optimized/drape001.webp": "a32ece5efd194f16cff098f2ad5fb7ad754c89b68ef88069c95ccdff133becc7",
+    "public/images/optimized/hair001.webp": "fcf4e4ffbfbaf9a275e14a31787df3e91d250565b6f737d90c601f9fab762b74",
+    "public/images/optimized/pants001.webp": "d16e2598677b224335d298de60e89142162c0f17523cac3324b424ed5c8eb8c3",
+    "public/images/optimized/shoes001.webp": "085770a5354a259891e1675d59597c068032e50705b06fb7245feb1740a3bf29",
+    "public/images/optimized/top001.webp": "b7b5a710f5478fee7f022c8d06df0c1a29b1fd166d92d7bbd82105bacfee9c4f",
+    "public/images/thumbnails/drape001.png": "d84715b50cf3fd9675c026e9732b222789801a1e0b1df06c8196885ca96d386c",
+    "public/images/thumbnails/hair001.png": "a4ddd55a0b637ad66952ad874c0a7e0dea59921302e88073647dce2fc5f86cfb",
+    "public/images/thumbnails/pants001.png": "2c4ff81824e8e42d6384ee48ac39a1279030a5b82ed5cd51479637804a9b99b4",
+    "public/images/thumbnails/shoes001.png": "b993043ff2fd05bbe949847a1232b658d55e95bab48fb893985b83e96692ffb1",
+    "public/images/thumbnails/top001.png": "a61e0e3f7545848e533c315e100f9732871c8ccb8a8ec2fd1bb02ef64383b59e"
+  }
+}
