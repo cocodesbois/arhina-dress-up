@@ -1,14 +1,14 @@
 {
   "identity": {
-    "id": "sunny-paper-doll",
-    "name": "Sunny Paper Doll",
-    "shortName": "Sunny Doll",
-    "description": "Dress a little paper character for a bright day.",
-    "homeLabel": "Sunny Paper Doll home",
-    "previewLabel": "Preview of the selected paper doll outfit",
-    "brandKicker": "SUNNY",
-    "brandName": "Paper Doll",
-    "downloadFilename": "sunny-paper-doll.png",
+    "id": "arhina-dress-up",
+    "name": "Arhina Dress-Up",
+    "shortName": "Arhina",
+    "description": "Arhina is a red-haired ambassadress between space realms, from Isilrina.",
+    "homeLabel": "Arhina Dress-Up home",
+    "previewLabel": "Preview of Arhina's selected outfit",
+    "brandKicker": "ARHINA",
+    "brandName": "Dress-Up",
+    "downloadFilename": "arhina-dress-up.png",
     "basePath": "./",
     "iconSource": "assets/branding/starter-icon.png"
   },
