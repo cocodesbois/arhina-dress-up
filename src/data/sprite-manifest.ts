@@ -34,7 +34,7 @@ const spriteManifest: Types.SpriteManifest = {
       y: 0,
       width: 2692,
       height: 2652,
-      sourceHash: "c646129b3983b0066b013b350ed9dc5882573dbc",
+      sourceHash: "bbd36e408f08d0025a3ff4d3e10f8ed37b0d5c5d",
     },
     "assets/sprites/background002.png": {
       file: "images/optimized/background002.webp",

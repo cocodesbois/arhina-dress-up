@@ -136,9 +136,16 @@
       "label": "Top"
     }
   ],
-  "requiredCategories": ["hair"],
+  "requiredCategories": [
+    "hair"
+  ],
   "requiredCategoryGroups": [],
-  "incompatibleCategories": [["top", "dress"]],
+  "incompatibleCategories": [
+    [
+      "top",
+      "dress"
+    ]
+  ],
   "numberedImport": {
     "filenameAliases": [],
     "triggerCategories": [],
