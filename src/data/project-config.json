@@ -62,15 +62,31 @@
       },
       {
         "type": "category",
+        "category": "gloves"
+      },
+      {
+        "type": "category",
         "category": "dress"
       },
       {
         "type": "category",
+        "category": "accessories"
+      },
+      {
+        "type": "category",
         "category": "hair"
+      },
+      {
+        "type": "category",
+        "category": "hat"
       }
     ]
   },
   "categories": [
+    {
+      "id": "accessories",
+      "label": "Accessories"
+    },
     {
       "id": "bijou",
       "label": "Bijou"
@@ -88,8 +104,16 @@
       "label": "Dress"
     },
     {
+      "id": "gloves",
+      "label": "Gloves"
+    },
+    {
       "id": "hair",
       "label": "Hair"
+    },
+    {
+      "id": "hat",
+      "label": "Hat"
     },
     {
       "id": "pants",
