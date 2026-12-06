@@ -30,11 +30,15 @@
       },
       {
         "type": "category",
+        "category": "bijou"
+      },
+      {
+        "type": "category",
         "category": "drape"
       },
       {
         "type": "category",
-        "category": "pants"
+        "category": "tights"
       },
       {
         "type": "category",
@@ -42,7 +46,23 @@
       },
       {
         "type": "category",
+        "category": "slip"
+      },
+      {
+        "type": "category",
+        "category": "pants"
+      },
+      {
+        "type": "category",
+        "category": "bra"
+      },
+      {
+        "type": "category",
         "category": "top"
+      },
+      {
+        "type": "category",
+        "category": "dress"
       },
       {
         "type": "category",
@@ -52,8 +72,20 @@
   },
   "categories": [
     {
+      "id": "bijou",
+      "label": "Bijou"
+    },
+    {
+      "id": "bra",
+      "label": "Bra"
+    },
+    {
       "id": "drape",
       "label": "Drape"
+    },
+    {
+      "id": "dress",
+      "label": "Dress"
     },
     {
       "id": "hair",
@@ -68,13 +100,21 @@
       "label": "Shoes"
     },
     {
+      "id": "slip",
+      "label": "Slip"
+    },
+    {
+      "id": "tights",
+      "label": "Tights"
+    },
+    {
       "id": "top",
       "label": "Top"
     }
   ],
   "requiredCategories": ["hair"],
   "requiredCategoryGroups": [],
-  "incompatibleCategories": [],
+  "incompatibleCategories": [["top", "dress"]],
   "numberedImport": {
     "filenameAliases": [],
     "triggerCategories": [],
