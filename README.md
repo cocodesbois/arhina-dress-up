@@ -1,12 +1,9 @@
-# Make your own dress-up app
+# Arhina Dress-Up
 
-This guide is for the starter project created from Ranma Dress-up Studio. You
-can replace the sample with your own character, create outfits, change images,
-and add more bodies or backgrounds. You do not need to write a script.
+Arhina is a red-haired ambassadress between space realms, from Isilrina.
 
-If you have not created your starter project yet, follow **Create a project** in
-the original repository's `docs/starter-setup.md` first. Come back here once
-you have opened the new project folder.
+This guide explains how to prepare and add outfits, change images, and manage
+Arhina's wardrobe. You do not need to write a script.
 
 ## Before you start
 
