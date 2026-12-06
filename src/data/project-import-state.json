@@ -72,6 +72,27 @@
     "public/images/thumbnails/tights002.png": "12aa3efa63ae3db8b80e1094c87411704ab052f1e4079b19c3365772ec699378",
     "public/images/thumbnails/tights003.png": "4427999d3e0d85af18f38610ae4ed5ff2d2d353feee3e190d0c5cd41e8e44df8",
     "public/images/thumbnails/top001.png": "a61e0e3f7545848e533c315e100f9732871c8ccb8a8ec2fd1bb02ef64383b59e",
-    "public/images/thumbnails/top003.png": "b0d0dca04e4f55bb1a58005aeb46d1c676c7b478039fea76860c360a223f4cc1"
+    "public/images/thumbnails/top003.png": "b0d0dca04e4f55bb1a58005aeb46d1c676c7b478039fea76860c360a223f4cc1",
+    "assets/sprites/hair004.png": "7e1ff9c35ec480a88c17244dc1bcb69693eea57a82e3a2f39c0d2618f72b3114",
+    "public/images/thumbnails/hair004.png": "f411adcddd05e000718e5077be707e972e116f64e91b6840e6b1a79dcd5ee3e8",
+    "assets/sprites/corset004.png": "084d93093ec7484bbb78411ed1f97dd92ed39243185828346000e7e69693973d",
+    "public/images/thumbnails/corset004.png": "5ddb69642432b9f2d4fa93c87f587bdcba1f4b0c7322b4d8ba4c8a75431b7a6d",
+    "assets/sprites/bra004.png": "e670c01a431ea69e4d5f9d24e48b654cab2848b406e63b682b163283a77d4c48",
+    "public/images/thumbnails/bra004.png": "7417193f66c33e88ac8dec786ef3445af6fb38cc643d643203ca6b3373ff20e6",
+    "assets/sprites/slip004.png": "18d41d51bdeaf0e1d2fc677b5aebb0385a51fb1310ec238ef4df9529a0ae3815",
+    "public/images/thumbnails/slip004.png": "41501a4239d431d7c118befdfb711c40ef95a318b7ac4d45f6ea41b69b0a72fc",
+    "assets/sprites/gloves004.png": "e081825b256e302bdf2d83693a06ec1b47c875256bde369984c7111471f2feed",
+    "public/images/thumbnails/gloves004.png": "79be57bab2f054352dab2d354f34eae900a0732c4a52b41b1f8e41ab7d63d9df",
+    "assets/sprites/shoes004.png": "b5ad910a876c530b5358fae8e24c7061cd0a27b083b08525ad2cd52bc3b7a1a5",
+    "public/images/thumbnails/shoes004.png": "9fe07f6ed6f03637d923d8458ca484bb29a296133ca9ba2bf8d2a0a00344a14c",
+    "assets/sprites/tights004.png": "9875ffdc429bf74a855801c62d1631d4e0e7c9e9c1b24181b140e59a447c0618",
+    "public/images/thumbnails/tights004.png": "86a7e1e47c9b5f5525bf00cbe99adc765111f2790c530bbd78e572c997facfd8",
+    "public/images/optimized/hair004.webp": "8f78fcf90bfbc2538ed9953ce5f14ec34864864d063b78e13353a643c1fac4d3",
+    "public/images/optimized/corset004.webp": "77cce4850174d9fdbc3ddfd2148d6f43a96a4863ea6db909ccc9248f1675d286",
+    "public/images/optimized/bra004.webp": "73083f302f9809f4927f14a4880e4b38162a0ec79a8fd434e791bd985a893343",
+    "public/images/optimized/slip004.webp": "5bca6eb0055e7d5da04a2d58b86f2b0b66080437bfe21873a5d833970e8da12b",
+    "public/images/optimized/gloves004.webp": "e012a141fa0842d74a4c4fcae47b63ea29a07a21ccec0947e721c59f9ec33400",
+    "public/images/optimized/shoes004.webp": "11e3cd214707a0ee57a2c8b2a2d9f895fab64863699781a56d1187014f8061d7",
+    "public/images/optimized/tights004.webp": "5bacfaf5b8989d3f65ebd426dced2db51a6af2741afe24ea1d49fc78cbf82a5a"
   }
 }

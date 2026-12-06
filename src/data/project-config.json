@@ -58,6 +58,10 @@
       },
       {
         "type": "category",
+        "category": "corset"
+      },
+      {
+        "type": "category",
         "category": "top"
       },
       {
@@ -94,6 +98,10 @@
     {
       "id": "bra",
       "label": "Bra"
+    },
+    {
+      "id": "corset",
+      "label": "Corset"
     },
     {
       "id": "drape",
