@@ -93,6 +93,21 @@
     "public/images/optimized/slip004.webp": "5bca6eb0055e7d5da04a2d58b86f2b0b66080437bfe21873a5d833970e8da12b",
     "public/images/optimized/gloves004.webp": "e012a141fa0842d74a4c4fcae47b63ea29a07a21ccec0947e721c59f9ec33400",
     "public/images/optimized/shoes004.webp": "11e3cd214707a0ee57a2c8b2a2d9f895fab64863699781a56d1187014f8061d7",
-    "public/images/optimized/tights004.webp": "5bacfaf5b8989d3f65ebd426dced2db51a6af2741afe24ea1d49fc78cbf82a5a"
+    "public/images/optimized/tights004.webp": "5bacfaf5b8989d3f65ebd426dced2db51a6af2741afe24ea1d49fc78cbf82a5a",
+    "assets/sprites/hat005.png": "25c45202f691db2c21fd5c52034c1f204e22bb5fca32ba9e2847e0e5a9b6bf20",
+    "public/images/thumbnails/hat005.png": "cc77963fabd1378fa1ae6fde8e13b507054a288444d29379906b378b12473250",
+    "assets/sprites/top005.png": "24397f14baa87d2464ae347ad5210fd688ccb27a18ef5ad5420a603ffc7ce72f",
+    "public/images/thumbnails/top005.png": "a359cc3f9e6ad07f38473569d5ccb17f4fe858be1a80feaf15e28166c7a158cf",
+    "assets/sprites/pants005.png": "d796697b04f9624ca461ee582cefdfbe93ab4fc3dee6f6856eb3e5c396fe4c79",
+    "public/images/thumbnails/pants005.png": "860222eeaf7ea2c2a1319e05442d73875ccf3e9bb184705f037122ffb4db34ff",
+    "assets/sprites/shoes005.png": "a1d6438ed6cdbed2999b5af8ca9f2aac51afc76f59d89e3383186791af1cff16",
+    "public/images/thumbnails/shoes005.png": "a25674794d6d2605b46a461f0c397706809c6713930cbbf6db19533c6e9af0c0",
+    "assets/sprites/hair005.png": "3903cab7e0468dffb424076f0cd89729d49bb0b2a6d4dec19bef28e6e604bd45",
+    "public/images/thumbnails/hair005.png": "7065b274545208d79c25f565ee45a0ac14791e6b57e82b49a292ddec948dac18",
+    "public/images/optimized/hat005.webp": "9ca7296b0eae771be015065c45d9df8a3325eaff630fb497c8460f6711e73811",
+    "public/images/optimized/top005.webp": "193a379e0b017d6e1c2416c889562329f65b79190071c7b3aa189a686afc046b",
+    "public/images/optimized/pants005.webp": "cba860b3ba4859c1b92a3ded9b2eaa15e282774ad95ead86cbcdbe6ca5167112",
+    "public/images/optimized/shoes005.webp": "6090fb16086357206c954990650db4095e7d5ad8812522aeeac5d9b315a25461",
+    "public/images/optimized/hair005.webp": "94105f3f18e2a3b6415822a08c68df93666b9c7b1d560813bcea3abf779085b4"
   }
 }

@@ -227,6 +227,16 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
       hairPosition: "back",
     },
 {
+      id: "hair005",
+      category: "hair",
+      label: "Hair 005",
+      source: "assets/sprites/hair005.png",
+      thumbnailSource: "images/thumbnails/hair005.png",
+      thumbnail: { x: 1176, y: 386, width: 301, height: 372 },
+      placement: sharedSpritePlacement,
+      hairPosition: "back",
+    },
+{
   "id": "hat003",
   "category": "hat",
   "label": "Hat 003",
@@ -241,6 +251,15 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
   "placement": sharedSpritePlacement
 },
 {
+      id: "hat005",
+      category: "hat",
+      label: "Hat 005",
+      source: "assets/sprites/hat005.png",
+      thumbnailSource: "images/thumbnails/hat005.png",
+      thumbnail: { x: 1262, y: 407, width: 190, height: 54 },
+      placement: sharedSpritePlacement,
+    },
+{
   "id": "pants001",
   "category": "pants",
   "label": "Pants 001",
@@ -254,6 +273,15 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
   },
   "placement": sharedSpritePlacement
 },
+{
+      id: "pants005",
+      category: "pants",
+      label: "Pants 005",
+      source: "assets/sprites/pants005.png",
+      thumbnailSource: "images/thumbnails/pants005.png",
+      thumbnail: { x: 998, y: 386, width: 570, height: 1923 },
+      placement: sharedSpritePlacement,
+    },
 {
   "id": "shoes001",
   "category": "shoes",
@@ -303,6 +331,15 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
       source: "assets/sprites/shoes004.png",
       thumbnailSource: "images/thumbnails/shoes004.png",
       thumbnail: { x: 704, y: 2141, width: 759, height: 308 },
+      placement: sharedSpritePlacement,
+    },
+{
+      id: "shoes005",
+      category: "shoes",
+      label: "Shoes 005",
+      source: "assets/sprites/shoes005.png",
+      thumbnailSource: "images/thumbnails/shoes005.png",
+      thumbnail: { x: 698, y: 2136, width: 768, height: 318 },
       placement: sharedSpritePlacement,
     },
 {
@@ -406,8 +443,18 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
     "height": 688
   },
   "placement": sharedSpritePlacement
-}
-],
+},
+
+    {
+      id: "top005",
+      category: "top",
+      label: "Top 005",
+      source: "assets/sprites/top005.png",
+      thumbnailSource: "images/thumbnails/top005.png",
+      thumbnail: { x: 808, y: 612, width: 918, height: 1475 },
+      placement: sharedSpritePlacement,
+    }
+  ],
 "outfits": [
   {
     "id": "001",
@@ -461,6 +508,18 @@ incompatibleCategories: projectConfig.incompatibleCategories.map((pair: string[]
         shoes: "shoes004",
         slip: "slip004",
         tights: "tights004"
+      },
+    },
+  
+    {
+      id: "005",
+      label: "Outfit 005",
+      items: {
+        hair: "hair005",
+        hat: "hat005",
+        pants: "pants005",
+        shoes: "shoes005",
+        top: "top005"
       },
     }
   ]

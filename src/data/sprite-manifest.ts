@@ -164,6 +164,14 @@ const spriteManifest: Types.SpriteManifest = {
       height: 1186,
       sourceHash: "3f73757c389d39f09d57c8267c66850fcdcfd14a",
     },
+    "assets/sprites/hair005.png": {
+      file: "images/optimized/hair005.webp",
+      x: 1176,
+      y: 386,
+      width: 301,
+      height: 372,
+      sourceHash: "465c749d2f0235260692533e6725bc70eb7f9e22",
+    },
     "assets/sprites/hat003.png": {
       file: "images/optimized/hat003.webp",
       x: 1300,
@@ -172,6 +180,14 @@ const spriteManifest: Types.SpriteManifest = {
       height: 83,
       sourceHash: "e55ad1b15a338016d37f451a5b9963e421271818",
     },
+    "assets/sprites/hat005.png": {
+      file: "images/optimized/hat005.webp",
+      x: 1262,
+      y: 407,
+      width: 190,
+      height: 54,
+      sourceHash: "40d030953e62a6778765457e545dce3c7c650b16",
+    },
     "assets/sprites/pants001.png": {
       file: "images/optimized/pants001.webp",
       x: 910,
@@ -179,6 +195,14 @@ const spriteManifest: Types.SpriteManifest = {
       width: 607,
       height: 792,
       sourceHash: "3f35b95e521c2a3259b56e373770cb131934d64b",
+    },
+    "assets/sprites/pants005.png": {
+      file: "images/optimized/pants005.webp",
+      x: 998,
+      y: 386,
+      width: 570,
+      height: 1923,
+      sourceHash: "a434ed60c36854a7d7bcc201d8c548e0ac7537c6",
     },
     "assets/sprites/shoes001.png": {
       file: "images/optimized/shoes001.webp",
@@ -211,6 +235,14 @@ const spriteManifest: Types.SpriteManifest = {
       width: 759,
       height: 308,
       sourceHash: "a9d3b236f6df5521ffacca11e14761507e81d30d",
+    },
+    "assets/sprites/shoes005.png": {
+      file: "images/optimized/shoes005.webp",
+      x: 698,
+      y: 2136,
+      width: 768,
+      height: 318,
+      sourceHash: "65ba71a67605f4545a194722b22729eb2d02f741",
     },
     "assets/sprites/slip002.png": {
       file: "images/optimized/slip002.webp",
@@ -275,6 +307,14 @@ const spriteManifest: Types.SpriteManifest = {
       width: 345,
       height: 688,
       sourceHash: "e7c66fb7f5b185b7e4ddc0f18d0bac7a15195e4b",
+    },
+    "assets/sprites/top005.png": {
+      file: "images/optimized/top005.webp",
+      x: 808,
+      y: 612,
+      width: 918,
+      height: 1475,
+      sourceHash: "a9888139c82f563f4304e20146371e720c5e3c13",
     },
   },
 };
