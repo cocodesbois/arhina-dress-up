@@ -480,8 +480,11 @@ npm run build
 npm run dev
 ```
 
-`npm run preview` serves the production build. Configure Pages separately
-before deployment, then review alignment, responsive layout, reset, PNG export
-and offline behavior in a browser.
+`npm run preview` serves the production build. In GitHub repository settings,
+set **Pages > Build and deployment > Source** to **GitHub Actions**. The Pages
+workflow builds and publishes `dist` on pushes to `main`; publishing the branch
+directly serves unprocessed source files and will not work. After deployment,
+review alignment, responsive layout, reset, PNG export and offline behavior in
+a browser.
 
 </details>
